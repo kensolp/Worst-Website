@@ -1,177 +1,112 @@
 
-/* THE INTERNET'S WORST NIGHTMARE */
-
 body {
-    background: repeating-conic-gradient(
-        red 0% 10%,
-        yellow 10% 20%,
-        lime 20% 30%,
-        magenta 30% 40%,
-        cyan 40% 50%
-    );
-
+    background: yellow;
     color: lime;
     font-family: "Comic Sans MS", cursive;
-    text-align: center;
-    margin: 0;
-    padding: 0;
+    font-size: 14px;
     overflow-x: hidden;
+    margin: 5px;
+    border: 10px solid red;
 }
 
-/* UNHINGED HEADINGS */
-
+/* tiny messy text */
 h1 {
-    background: linear-gradient(90deg, red, blue, lime, hotpink, yellow);
-    color: cyan;
-    font-size: 85px;
-    font-family: Impact, fantasy;
-    text-shadow: 8px 8px red, -8px -8px lime;
-    border: 20px dashed purple;
-    transform: rotate(-8deg) scale(1.2);
+    font-size: 18px;
+    color: lime;
+    background: yellow;
+    border: 2px solid red;
+    text-shadow: 2px 1px blue;
+    text-decoration: line-through;
+    transform: rotate(2deg);
+    margin: -15px 20px;
     position: relative;
-    z-index: 5;
-    margin: -20px;
-    letter-spacing: -10px;
+    z-index: 4;
 }
-
-/* RANDOM HEADINGS */
 
 h2 {
-    background-color: hotpink;
-    color: yellow;
-    font-size: 70px;
-    transform: rotate(12deg);
-    border: 15px ridge lime;
-    text-shadow: 5px 5px blue;
-    margin: -40px;
+    font-size: 15px;
+    color: lime;
+    background: yellow;
+    border: 1px solid blue;
+    text-decoration: underline overline line-through;
+    transform: rotate(-3deg);
+    margin: -10px;
 }
-
-/* OVERLAPPING TEXT */
 
 p {
-    background-color: lime;
-    color: red;
-    font-size: 50px;
-    font-family: Impact, fantasy;
-    border: 15px groove blue;
-    transform: rotate(-10deg);
-    margin: -30px;
+    font-size: 13px;
+    color: lime;
+    background: yellow;
+    border: 1px solid red;
+    text-decoration: line-through;
+    letter-spacing: -2px;
+    margin: -20px 10px;
     position: relative;
-    z-index: 10;
-    letter-spacing: -5px;
-    text-shadow: 4px 4px purple;
+    z-index: 5;
 }
 
-/* IMAGES EVERYWHERE */
+marquee {
+    font-size: 14px;
+    color: lime;
+    background: yellow;
+    border: 1px solid blue;
+    margin: -15px;
+}
 
+/* weird overlapping images */
 .pictures {
-    background: repeating-linear-gradient(
-        45deg,
-        orange,
-        purple 20px,
-        yellow 40px,
-        lime 60px
-    );
-
-    border: 30px groove red;
     display: flex;
     flex-wrap: wrap;
-    justify-content: space-around;
-    overflow: visible;
+    background: yellow;
+    border: 3px solid red;
+    margin: -15px;
 }
 
 img {
-    width: 220px;
-    height: 220px;
-    border: 15px dotted blue;
-    padding: 15px;
-    margin: -20px;
-    background-color: hotpink;
-    transform: rotate(25deg) scale(1.3);
+    width: 90px;
+    height: 70px;
+    border: 2px solid lime;
+    margin: -15px;
+    padding: 2px;
+    transform: rotate(7deg);
     position: relative;
-    z-index: 8;
+    z-index: 6;
 }
 
-/* LINKS THAT LOOK TERRIBLE */
-
+/* messy links */
 a {
-    background-color: red;
-    color: cyan;
-    font-size: 60px;
-    font-family: Impact, fantasy;
-    border: 20px double lime;
-    transform: rotate(15deg);
-    text-shadow: 5px 5px blue;
-}
-
-a:hover {
-    background-color: black;
-    color: yellow;
-    font-size: 90px;
-    transform: rotate(-30deg);
-}
-
-/* MARQUEE CHAOS */
-
-marquee {
-    background: repeating-linear-gradient(
-        90deg,
-        red,
-        yellow,
-        lime,
-        blue,
-        hotpink
-    );
-
-    color: purple;
-    font-size: 60px;
-    font-family: Impact, fantasy;
-    border: 20px ridge cyan;
-    letter-spacing: 15px;
-}
-
-/* RANDOM CHAOTIC EFFECTS */
-
-* {
-    box-shadow: 10px 10px 20px magenta;
-}
-
-h1::before {
-    content: "※※※ ☠ ✧ ₊ ⌁ ░▒▓ ";
     color: lime;
+    background: yellow;
+    font-size: 13px;
+    border: 1px solid blue;
+    text-decoration: line-through;
+    margin: -20px;
+}
+
+/* random symbols */
+h1::before {
+    content: "※※ †";
 }
 
 h1::after {
-    content: " ▓▒░ ⌁ ₊ ✧ ☠ ※※※";
-    color: hotpink;
+    content: " ₊░▒ ※";
 }
 
 h2::before {
-    content: "✦ ✧ ※ ₊ ☠ ";
+    content: "⌁※";
 }
 
 h2::after {
-    content: " ☠ ₊ ※ ✧ ✦";
+    content: "†░▒";
 }
 
-/* MORE VISUAL NONSENSE */
-
-body::before {
-    content: "※ ✧ ☠ ₊ ⌁ ░▒▓ ※ ✧ ☠ ₊ ⌁ ░▒▓ ※ ✧ ☠";
-    color: magenta;
-    font-size: 45px;
-    position: fixed;
-    top: 0;
-    left: 0;
-    z-index: 20;
+/* random lines */
+* {
+    text-decoration-skip-ink: none;
 }
 
-body::after {
-    content: "░▒▓ ※ ✧ ☠ ₊ ⌁ ※ ✧ ☠ ▓▒░";
-    color: blue;
-    font-size: 50px;
-    position: fixed;
-    bottom: 0;
-    right: 0;
-    z-index: 20;
+a:hover {
+    color: red;
+    background: lime;
+    transform: rotate(20deg);
 }
