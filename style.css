@@ -7,8 +7,10 @@ body {
     overflow-x: hidden;
 }
 
+/* TOP TEXT BOX */
+
 .mess {
-    height: 150px;
+    height: 170px;
     background: yellow;
     border: 10px solid red;
     position: relative;
@@ -40,53 +42,182 @@ body {
 .w13 { top: 110px; left: 300px; }
 .w14 { top: 60px; left: 600px; transform: rotate(10deg); }
 .w15 { top: 120px; left: 150px; }
+.w16 { top: 25px; left: 700px; }
+.w17 { top: 90px; left: 650px; transform: rotate(5deg); }
+.w18 { top: 130px; left: 450px; }
+.w19 { top: 15px; left: 850px; transform: rotate(-8deg); }
+.w20 { top: 75px; left: 900px; }
+
+/* CHAOTIC LINKS */
+
+.nav {
+    height: 50px;
+    position: relative;
+    background: yellow;
+}
+
+.nav a {
+    position: absolute;
+    font-size: 14px;
+    color: lime;
+    background: yellow;
+    border: 2px solid blue;
+    text-decoration: line-through;
+}
+
+.nav a:nth-child(1) {
+    left: 10px;
+    top: 5px;
+    transform: rotate(-5deg);
+}
+
+.nav a:nth-child(2) {
+    left: 200px;
+    top: 15px;
+    transform: rotate(8deg);
+}
+
+.nav a:nth-child(3) {
+    left: 400px;
+    top: 0px;
+    transform: rotate(-10deg);
+}
+
+/* SCATTERED IMAGES */
 
 .chaos {
+    position: relative;
+    height: 750px;
     background: yellow;
     border: 5px solid red;
-    display: flex;
-    flex-wrap: wrap;
-    position: relative;
-    margin-top: -20px;
 }
 
-img {
-    width: 100px;
-    height: 80px;
-    border: 3px dotted lime;
-    margin: -15px;
-    padding: 2px;
-    transform: rotate(10deg);
-    position: relative;
+/* EVERY IMAGE HAS ITS OWN POSITION */
+
+.chaos img {
+    position: absolute;
+    width: 280px;
+    height: 210px;
+    border: 5px dotted lime;
+    padding: 3px;
+    background: hotpink;
+    object-fit: cover;
 }
 
-p {
-    color: lime;
+/* IMAGE 1 */
+.chaos img:nth-child(1) {
+    top: 10px;
+    left: 5px;
+    transform: rotate(-15deg);
+    z-index: 4;
+}
+
+/* IMAGE 2 */
+.chaos img:nth-child(2) {
+    top: 100px;
+    left: 180px;
+    transform: rotate(20deg);
+    z-index: 6;
+}
+
+/* IMAGE 3 */
+.chaos img:nth-child(3) {
+    top: 20px;
+    left: 400px;
+    transform: rotate(8deg);
+    z-index: 2;
+}
+
+/* IMAGE 4 */
+.chaos img:nth-child(4) {
+    top: 200px;
+    left: 80px;
+    transform: rotate(35deg);
+    z-index: 8;
+}
+
+/* IMAGE 5 */
+.chaos img:nth-child(5) {
+    top: 180px;
+    left: 350px;
+    transform: rotate(-25deg);
+    z-index: 5;
+}
+
+/* IMAGE 6 */
+.chaos img:nth-child(6) {
+    top: 50px;
+    left: 650px;
+    transform: rotate(-10deg);
+    z-index: 7;
+}
+
+/* IMAGE 7 */
+.chaos img:nth-child(7) {
+    top: 300px;
+    left: 450px;
+    transform: rotate(30deg);
+    z-index: 3;
+}
+
+/* IMAGE 8 */
+.chaos img:nth-child(8) {
+    top: 350px;
+    left: 150px;
+    transform: rotate(-20deg);
+    z-index: 9;
+}
+
+/* IMAGE 9 */
+.chaos img:nth-child(9) {
+    top: 400px;
+    left: 600px;
+    transform: rotate(15deg);
+    z-index: 6;
+}
+
+/* IMAGE 10 */
+.chaos img:nth-child(10) {
+    top: 500px;
+    left: 300px;
+    transform: rotate(-35deg);
+    z-index: 10;
+}
+
+/* BOTTOM WORDS */
+
+.bottom {
+    position: relative;
+    height: 100px;
     background: yellow;
+}
+
+.bottom span {
+    position: absolute;
+    color: lime;
     font-size: 14px;
-    text-decoration: line-through;
     border: 1px solid blue;
-    margin: -10px;
-}
-
-a {
-    color: lime;
-    background: yellow;
-    font-size: 13px;
     text-decoration: line-through;
-    border: 1px solid blue;
-    margin: -10px;
 }
 
-a:hover {
-    color: red;
-    background: lime;
+.bottom span:nth-child(1) {
+    left: 10px;
+    top: 5px;
 }
 
-.word::before {
-    content: "※";
+.bottom span:nth-child(2) {
+    left: 180px;
+    top: 20px;
+    transform: rotate(10deg);
 }
 
-.word::after {
-    content: "†";
+.bottom span:nth-child(3) {
+    left: 350px;
+    top: 5px;
+}
+
+.bottom span:nth-child(4) {
+    left: 500px;
+    top: 30px;
+    transform: rotate(-8deg);
 }
