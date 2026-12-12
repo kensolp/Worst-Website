@@ -1,0 +1,88 @@
+
+/* THE WORST CSS EVER CREATED */
+
+body {
+    background-color: yellow;
+    color: lime;
+    font-family: "Comic Sans MS", cursive;
+    text-align: center;
+    cursor: crosshair;
+}
+
+h1 {
+    background-color: red;
+    color: cyan;
+    font-size: 65px;
+    border: 15px dashed blue;
+    transform: rotate(-3deg);
+    text-shadow: 5px 5px hotpink;
+}
+
+h2 {
+    background-color: hotpink;
+    color: purple;
+    font-size: 45px;
+    text-decoration: underline overline;
+    border: 10px ridge orange;
+}
+
+p {
+    background-color: lime;
+    color: red;
+    font-size: 30px;
+    border: 8px groove blue;
+    padding: 15px;
+}
+
+marquee {
+    background-color: blue;
+    color: yellow;
+    font-size: 40px;
+    border: 12px dotted pink;
+}
+
+.pictures {
+    background-color: orange;
+    border: 20px groove purple;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+img {
+    width: 180px;
+    height: 180px;
+    border: 12px dotted blue;
+    padding: 10px;
+    margin: 20px;
+    background-color: hotpink;
+    transform: rotate(15deg);
+}
+
+a {
+    background-color: lime;
+    color: red;
+    font-size: 35px;
+    border: 10px double purple;
+}
+
+a:hover {
+    background-color: black;
+    color: yellow;
+    font-size: 50px;
+}
+
+h1:hover {
+    color: magenta;
+    background-color: green;
+    transform: rotate(10deg);
+}
+
+body {
+    margin: 5px;
+    padding: 20px;
+}
+
+* {
+    box-shadow: 10px 10px 10px pink;
+}
