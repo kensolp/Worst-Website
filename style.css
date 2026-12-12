@@ -3,110 +3,90 @@ body {
     background: yellow;
     color: lime;
     font-family: "Comic Sans MS", cursive;
-    font-size: 14px;
-    overflow-x: hidden;
     margin: 5px;
+    overflow-x: hidden;
+}
+
+.mess {
+    height: 150px;
+    background: yellow;
     border: 10px solid red;
-}
-
-/* tiny messy text */
-h1 {
-    font-size: 18px;
-    color: lime;
-    background: yellow;
-    border: 2px solid red;
-    text-shadow: 2px 1px blue;
-    text-decoration: line-through;
-    transform: rotate(2deg);
-    margin: -15px 20px;
     position: relative;
-    z-index: 4;
+    overflow: hidden;
 }
 
-h2 {
-    font-size: 15px;
-    color: lime;
-    background: yellow;
-    border: 1px solid blue;
-    text-decoration: underline overline line-through;
-    transform: rotate(-3deg);
-    margin: -10px;
-}
-
-p {
-    font-size: 13px;
-    color: lime;
-    background: yellow;
-    border: 1px solid red;
-    text-decoration: line-through;
-    letter-spacing: -2px;
-    margin: -20px 10px;
-    position: relative;
-    z-index: 5;
-}
-
-marquee {
+.word {
+    position: absolute;
     font-size: 14px;
     color: lime;
     background: yellow;
+    text-decoration: line-through;
+    white-space: nowrap;
     border: 1px solid blue;
-    margin: -15px;
 }
 
-/* weird overlapping images */
-.pictures {
+.w1 { top: 5px; left: 10px; }
+.w2 { top: 20px; left: 180px; transform: rotate(5deg); }
+.w3 { top: 5px; left: 260px; }
+.w4 { top: 30px; left: 400px; transform: rotate(-4deg); }
+.w5 { top: 60px; left: 20px; }
+.w6 { top: 70px; left: 180px; transform: rotate(8deg); }
+.w7 { top: 50px; left: 260px; }
+.w8 { top: 90px; left: 400px; transform: rotate(-10deg); }
+.w9 { top: 100px; left: 50px; }
+.w10 { top: 15px; left: 500px; }
+.w11 { top: 80px; left: 200px; transform: rotate(-5deg); }
+.w12 { top: 40px; left: 550px; }
+.w13 { top: 110px; left: 300px; }
+.w14 { top: 60px; left: 600px; transform: rotate(10deg); }
+.w15 { top: 120px; left: 150px; }
+
+.chaos {
+    background: yellow;
+    border: 5px solid red;
     display: flex;
     flex-wrap: wrap;
-    background: yellow;
-    border: 3px solid red;
-    margin: -15px;
+    position: relative;
+    margin-top: -20px;
 }
 
 img {
-    width: 90px;
-    height: 70px;
-    border: 2px solid lime;
+    width: 100px;
+    height: 80px;
+    border: 3px dotted lime;
     margin: -15px;
     padding: 2px;
-    transform: rotate(7deg);
+    transform: rotate(10deg);
     position: relative;
-    z-index: 6;
 }
 
-/* messy links */
+p {
+    color: lime;
+    background: yellow;
+    font-size: 14px;
+    text-decoration: line-through;
+    border: 1px solid blue;
+    margin: -10px;
+}
+
 a {
     color: lime;
     background: yellow;
     font-size: 13px;
-    border: 1px solid blue;
     text-decoration: line-through;
-    margin: -20px;
-}
-
-/* random symbols */
-h1::before {
-    content: "※※ †";
-}
-
-h1::after {
-    content: " ₊░▒ ※";
-}
-
-h2::before {
-    content: "⌁※";
-}
-
-h2::after {
-    content: "†░▒";
-}
-
-/* random lines */
-* {
-    text-decoration-skip-ink: none;
+    border: 1px solid blue;
+    margin: -10px;
 }
 
 a:hover {
     color: red;
     background: lime;
-    transform: rotate(20deg);
+}
+
+.word::before {
+    content: "※";
+}
+
+.word::after {
+    content: "†";
 }
