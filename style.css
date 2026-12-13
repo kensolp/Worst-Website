@@ -7,10 +7,10 @@ body {
     overflow-x: hidden;
 }
 
-/* TEXT CHAOS */
+/* TOP TEXT AREA */
 
 .mess {
-    height: 170px;
+    height: 220px;
     background: yellow;
     border: 10px solid red;
     position: relative;
@@ -19,76 +19,64 @@ body {
 
 .word {
     position: absolute;
-    font-size: 19px;
+    font-size: 30px;
     color: lime;
     background: yellow;
     text-decoration: line-through;
     white-space: nowrap;
-    border: 2px solid blue;
-    text-shadow: 2px 1px red;
+    border: 3px solid blue;
+    text-shadow: 3px 2px red;
 }
 
-.w1 { top: 5px; left: 10px; }
-.w2 { top: 20px; left: 180px; transform: rotate(5deg); }
-.w3 { top: 5px; left: 260px; }
-.w4 { top: 30px; left: 400px; transform: rotate(-4deg); }
-.w5 { top: 60px; left: 20px; }
-.w6 { top: 70px; left: 180px; transform: rotate(8deg); }
-.w7 { top: 50px; left: 260px; }
-.w8 { top: 90px; left: 400px; transform: rotate(-10deg); }
-.w9 { top: 100px; left: 50px; }
-.w10 { top: 15px; left: 500px; }
-.w11 { top: 80px; left: 200px; transform: rotate(-5deg); }
-.w12 { top: 40px; left: 550px; }
-.w13 { top: 110px; left: 300px; }
-.w14 { top: 60px; left: 600px; transform: rotate(10deg); }
-.w15 { top: 120px; left: 150px; }
+/* WORD POSITIONS */
 
-.w16 { top: 20px; left: 700px; transform: rotate(15deg); }
-.w17 { top: 80px; left: 800px; transform: rotate(-12deg); }
-.w18 { top: 120px; left: 900px; transform: rotate(8deg); }
-.w19 { top: 35px; left: 1000px; transform: rotate(-5deg); }
-.w20 { top: 100px; left: 1100px; transform: rotate(20deg); }
+.w1 { top: 5px; left: 10px; transform: rotate(-5deg); }
+.w2 { top: 35px; left: 180px; transform: rotate(8deg); }
+.w3 { top: 5px; left: 350px; transform: rotate(-3deg); }
+.w4 { top: 65px; left: 500px; transform: rotate(10deg); }
+.w5 { top: 100px; left: 20px; transform: rotate(-8deg); }
+.w6 { top: 130px; left: 200px; transform: rotate(5deg); }
+.w7 { top: 80px; left: 350px; transform: rotate(-10deg); }
+.w8 { top: 150px; left: 500px; transform: rotate(12deg); }
+.w9 { top: 170px; left: 100px; transform: rotate(-5deg); }
+.w10 { top: 20px; left: 650px; transform: rotate(15deg); }
+.w11 { top: 120px; left: 300px; transform: rotate(-7deg); }
+.w12 { top: 40px; left: 700px; transform: rotate(5deg); }
+.w13 { top: 180px; left: 400px; transform: rotate(-12deg); }
+.w14 { top: 90px; left: 800px; transform: rotate(8deg); }
+.w15 { top: 150px; left: 750px; transform: rotate(-5deg); }
 
-.w21 { top: 130px; left: 700px; transform: rotate(-15deg); }
-.w22 { top: 10px; left: 850px; transform: rotate(10deg); }
-.w23 { top: 60px; left: 1000px; transform: rotate(-20deg); }
-.w24 { top: 110px; left: 1150px; transform: rotate(15deg); }
-.w25 { top: 40px; left: 1250px; transform: rotate(-10deg); }
-.w26 { top: 150px; left: 900px; transform: rotate(5deg); }
-.w27 { top: 90px; left: 1300px; transform: rotate(-15deg); }
-.w28 { top: 20px; left: 1400px; transform: rotate(20deg); }
-.w29 { top: 130px; left: 1450px; transform: rotate(-8deg); }
-.w30 { top: 60px; left: 1550px; transform: rotate(12deg); }
+.w16 { top: 20px; left: 900px; transform: rotate(15deg); }
+.w17 { top: 80px; left: 1000px; transform: rotate(-12deg); }
+.w18 { top: 120px; left: 1100px; transform: rotate(8deg); }
+.w19 { top: 35px; left: 1200px; transform: rotate(-5deg); }
+.w20 { top: 100px; left: 1300px; transform: rotate(20deg); }
 
-.word:nth-child(odd) {
-    text-decoration: line-through;
-}
+.w21 { top: 130px; left: 900px; transform: rotate(-15deg); }
+.w22 { top: 10px; left: 1050px; transform: rotate(10deg); }
+.w23 { top: 60px; left: 1200px; transform: rotate(-20deg); }
+.w24 { top: 110px; left: 1350px; transform: rotate(15deg); }
+.w25 { top: 40px; left: 1450px; transform: rotate(-10deg); }
+.w26 { top: 150px; left: 1100px; transform: rotate(5deg); }
+.w27 { top: 90px; left: 1500px; transform: rotate(-15deg); }
+.w28 { top: 20px; left: 1550px; transform: rotate(20deg); }
+.w29 { top: 130px; left: 1600px; transform: rotate(-8deg); }
+.w30 { top: 60px; left: 1650px; transform: rotate(12deg); }
 
-.word:nth-child(even) {
-    text-decoration: underline;
-}
-
-.word:hover {
-    font-size: 30px;
-    color: red;
-    background: lime;
-}
-
-/* LINKS */
+/* CLICKABLE PAGE LINKS */
 
 .nav {
-    height: 50px;
+    height: 60px;
     position: relative;
     background: yellow;
 }
 
 .nav a {
     position: absolute;
-    font-size: 18px;
+    font-size: 25px;
     color: lime;
     background: yellow;
-    border: 2px solid blue;
+    border: 3px solid blue;
     text-decoration: line-through;
 }
 
@@ -99,102 +87,104 @@ body {
 }
 
 .nav a:nth-child(2) {
-    left: 250px;
+    left: 300px;
     top: 15px;
     transform: rotate(8deg);
 }
 
 .nav a:nth-child(3) {
-    left: 500px;
+    left: 650px;
     top: 0px;
     transform: rotate(-10deg);
 }
 
-/* IMAGE MESS */
+/* BIG SCATTERED IMAGES */
 
 .chaos {
     position: relative;
-    height: 750px;
+    height: 1000px;
     background: yellow;
     border: 5px solid red;
 }
 
 .chaos img {
     position: absolute;
-    width: 280px;
-    height: 210px;
-    border: 5px dotted lime;
-    padding: 3px;
+    width: 340px;
+    height: 260px;
+    border: 8px dotted lime;
+    padding: 4px;
     background: hotpink;
     object-fit: cover;
 }
 
+/* IMAGES ACROSS THE WHOLE PAGE */
+
 .chaos img:nth-child(1) {
     top: 10px;
-    left: 5px;
+    left: 10px;
     transform: rotate(-15deg);
     z-index: 4;
 }
 
 .chaos img:nth-child(2) {
-    top: 100px;
-    left: 180px;
+    top: 120px;
+    left: 250px;
     transform: rotate(20deg);
     z-index: 6;
 }
 
 .chaos img:nth-child(3) {
     top: 20px;
-    left: 400px;
+    left: 550px;
     transform: rotate(8deg);
     z-index: 2;
 }
 
 .chaos img:nth-child(4) {
-    top: 200px;
-    left: 80px;
+    top: 250px;
+    left: 100px;
     transform: rotate(35deg);
     z-index: 8;
 }
 
 .chaos img:nth-child(5) {
-    top: 180px;
-    left: 350px;
+    top: 200px;
+    left: 500px;
     transform: rotate(-25deg);
     z-index: 5;
 }
 
 .chaos img:nth-child(6) {
     top: 50px;
-    left: 650px;
+    left: 850px;
     transform: rotate(-10deg);
     z-index: 7;
 }
 
 .chaos img:nth-child(7) {
-    top: 300px;
-    left: 450px;
+    top: 350px;
+    left: 750px;
     transform: rotate(30deg);
     z-index: 3;
 }
 
 .chaos img:nth-child(8) {
-    top: 350px;
-    left: 150px;
+    top: 400px;
+    left: 1100px;
     transform: rotate(-20deg);
     z-index: 9;
 }
 
 .chaos img:nth-child(9) {
-    top: 400px;
-    left: 600px;
+    top: 300px;
+    left: 1350px;
     transform: rotate(15deg);
     z-index: 6;
 }
 
 .chaos img:nth-child(10) {
-    top: 500px;
-    left: 300px;
+    top: 550px;
+    left: 500px;
     transform: rotate(-35deg);
     z-index: 10;
 }
@@ -203,15 +193,15 @@ body {
 
 .bottom {
     position: relative;
-    height: 100px;
+    height: 150px;
     background: yellow;
 }
 
 .bottom span {
     position: absolute;
     color: lime;
-    font-size: 18px;
-    border: 1px solid blue;
+    font-size: 30px;
+    border: 3px solid blue;
     text-decoration: line-through;
 }
 
@@ -221,18 +211,18 @@ body {
 }
 
 .bottom span:nth-child(2) {
-    left: 180px;
+    left: 300px;
     top: 20px;
     transform: rotate(10deg);
 }
 
 .bottom span:nth-child(3) {
-    left: 350px;
+    left: 700px;
     top: 5px;
 }
 
 .bottom span:nth-child(4) {
-    left: 500px;
+    left: 1100px;
     top: 30px;
     transform: rotate(-8deg);
 }
