@@ -148,3 +148,93 @@ nav a:hover {
     color: lime;
     font-size: 70px;
 }
+
+/* ========================================= */
+/*        COLOR-CHANGING CHAOS MODE          */
+/* ========================================= */
+
+body {
+    animation: backgroundChaos 8s infinite linear;
+}
+
+@keyframes backgroundChaos {
+    0%   { background-color: #ff00ff; }
+    20%  { background-color: #00ffff; }
+    40%  { background-color: #ffff00; }
+    60%  { background-color: #39ff14; }
+    80%  { background-color: #ff3300; }
+    100% { background-color: #ff00ff; }
+}
+
+/* Color-changing words */
+
+h1, h2, h3, p, marquee, .mess, .midword {
+    animation: textChaos 6s infinite linear;
+}
+
+@keyframes textChaos {
+    0%   { color: #ff0000; }
+    20%  { color: #00ffff; }
+    40%  { color: #ffff00; }
+    60%  { color: #00ff00; }
+    80%  { color: #ff00ff; }
+    100% { color: #ff0000; }
+}
+
+/* Color-changing links */
+
+a {
+    animation: linkChaos 4s infinite linear;
+}
+
+@keyframes linkChaos {
+    0%   { color: #00ffff; }
+    25%  { color: #ff00ff; }
+    50%  { color: #ffff00; }
+    75%  { color: #00ff00; }
+    100% { color: #00ffff; }
+}
+
+/* ========================================= */
+/*        ANIMATED IMAGE CHAOS               */
+/* ========================================= */
+
+/* About half the images on each page animate */
+
+.img1, .img3, .img5,
+.img7, .img9, .img11,
+.img13, .img15, .img17, .img19 {
+    animation: imageChaos 3.5s infinite ease-in-out;
+}
+
+@keyframes imageChaos {
+    0% {
+        translate: 0px 0px;
+        rotate: -3deg;
+        filter: hue-rotate(0deg);
+    }
+
+    25% {
+        translate: 0px -12px;
+        rotate: 4deg;
+        filter: hue-rotate(90deg);
+    }
+
+    50% {
+        translate: 8px 5px;
+        rotate: -6deg;
+        filter: hue-rotate(180deg);
+    }
+
+    75% {
+        translate: -8px -5px;
+        rotate: 5deg;
+        filter: hue-rotate(270deg);
+    }
+
+    100% {
+        translate: 0px 0px;
+        rotate: -3deg;
+        filter: hue-rotate(360deg);
+    }
+}
