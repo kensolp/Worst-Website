@@ -238,3 +238,107 @@ animation: linkChaos 0.3s infinite linear;
         filter: hue-rotate(360deg);
     }
 }
+
+/* =========================================
+   WHOLE WEBSITE: MOVING IMAGE CHAOS
+   NO IMAGE ROTATION
+========================================= */
+
+/* Smooth color changes */
+body {
+    animation: backgroundChaos 6s infinite linear !important;
+}
+
+h1, h2, h3, p, marquee, .mess, .midword {
+    animation: textChaos 5s infinite linear !important;
+}
+
+a {
+    animation: linkChaos 5s infinite linear !important;
+}
+
+/* Images travel across the page */
+.chaos img {
+    animation-name: pageRoam !important;
+    animation-timing-function: ease-in-out !important;
+    animation-iteration-count: infinite !important;
+    animation-direction: alternate !important;
+    animation-fill-mode: both !important;
+    z-index: 50;
+}
+
+/* Different speeds so images don't move together */
+.chaos img:nth-of-type(1)  { animation-duration: 14s !important; }
+.chaos img:nth-of-type(2)  { animation-duration: 19s !important; animation-delay: -4s !important; }
+.chaos img:nth-of-type(3)  { animation-duration: 17s !important; animation-delay: -8s !important; }
+.chaos img:nth-of-type(4)  { animation-duration: 22s !important; animation-delay: -3s !important; }
+.chaos img:nth-of-type(5)  { animation-duration: 13s !important; animation-delay: -6s !important; }
+.chaos img:nth-of-type(6)  { animation-duration: 20s !important; animation-delay: -10s !important; }
+.chaos img:nth-of-type(7)  { animation-duration: 16s !important; animation-delay: -2s !important; }
+.chaos img:nth-of-type(8)  { animation-duration: 23s !important; animation-delay: -9s !important; }
+.chaos img:nth-of-type(9)  { animation-duration: 15s !important; animation-delay: -5s !important; }
+.chaos img:nth-of-type(10) { animation-duration: 21s !important; animation-delay: -7s !important; }
+.chaos img:nth-of-type(11) { animation-duration: 18s !important; animation-delay: -11s !important; }
+.chaos img:nth-of-type(12) { animation-duration: 14s !important; animation-delay: -4s !important; }
+.chaos img:nth-of-type(13) { animation-duration: 24s !important; animation-delay: -12s !important; }
+.chaos img:nth-of-type(14) { animation-duration: 17s !important; animation-delay: -3s !important; }
+.chaos img:nth-of-type(15) { animation-duration: 20s !important; animation-delay: -8s !important; }
+.chaos img:nth-of-type(16) { animation-duration: 13s !important; animation-delay: -5s !important; }
+.chaos img:nth-of-type(17) { animation-duration: 22s !important; animation-delay: -10s !important; }
+.chaos img:nth-of-type(18) { animation-duration: 16s !important; animation-delay: -6s !important; }
+.chaos img:nth-of-type(19) { animation-duration: 19s !important; animation-delay: -2s !important; }
+.chaos img:nth-of-type(20) { animation-duration: 15s !important; animation-delay: -9s !important; }
+
+/* Movement paths - NO ROTATION */
+@keyframes pageRoam {
+    0% {
+        transform: translate(0vw, 0vh);
+    }
+
+    20% {
+        transform: translate(35vw, 15vh);
+    }
+
+    40% {
+        transform: translate(-20vw, 35vh);
+    }
+
+    60% {
+        transform: translate(55vw, -20vh);
+    }
+
+    80% {
+        transform: translate(15vw, 30vh);
+    }
+
+    100% {
+        transform: translate(-35vw, -15vh);
+    }
+}
+
+/* Smooth color shifting */
+@keyframes backgroundChaos {
+    0%   { background-color: #ff00ff; }
+    20%  { background-color: #00ffff; }
+    40%  { background-color: #ffff00; }
+    60%  { background-color: #39ff14; }
+    80%  { background-color: #ff3300; }
+    100% { background-color: #ff00ff; }
+}
+
+@keyframes textChaos {
+    0%   { color: #ff0000; }
+    20%  { color: #00ffff; }
+    40%  { color: #ffff00; }
+    60%  { color: #00ff00; }
+    80%  { color: #ff00ff; }
+    100% { color: #ff0000; }
+}
+
+@keyframes linkChaos {
+    0%   { color: #00ffff; }
+    25%  { color: #ff00ff; }
+    50%  { color: #ffff00; }
+    75%  { color: #00ff00; }
+    100% { color: #00ffff; }
+}
