@@ -342,3 +342,82 @@ a {
     75%  { color: #00ff00; }
     100% { color: #00ffff; }
 }
+
+/* =========================================
+   WORDS ESCAPING INTO CHAOS
+========================================= */
+
+/* Animate selected scattered words */
+.mess .word {
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+/* Different words have different movement patterns */
+.mess .w1  { animation: wordMove1 7s infinite alternate ease-in-out !important; }
+.mess .w3  { animation: wordMove2 9s infinite alternate ease-in-out !important; }
+.mess .w5  { animation: wordMove3 6s infinite alternate ease-in-out !important; }
+.mess .w7  { animation: wordMove4 8s infinite alternate ease-in-out !important; }
+.mess .w9  { animation: wordMove5 10s infinite alternate ease-in-out !important; }
+.mess .w11 { animation: wordMove6 7s infinite alternate ease-in-out !important; }
+.mess .w13 { animation: wordMove7 9s infinite alternate ease-in-out !important; }
+.mess .w15 { animation: wordMove8 6s infinite alternate ease-in-out !important; }
+.mess .w17 { animation: wordMove9 8s infinite alternate ease-in-out !important; }
+.mess .w19 { animation: wordMove10 11s infinite alternate ease-in-out !important; }
+.mess .w21 { animation: wordMove1 8s infinite alternate ease-in-out !important; }
+.mess .w23 { animation: wordMove3 9s infinite alternate ease-in-out !important; }
+.mess .w25 { animation: wordMove5 7s infinite alternate ease-in-out !important; }
+.mess .w27 { animation: wordMove7 10s infinite alternate ease-in-out !important; }
+.mess .w29 { animation: wordMove9 6s infinite alternate ease-in-out !important; }
+
+/* Word movement paths */
+@keyframes wordMove1 {
+    from { translate: 0 0; }
+    to   { translate: 30vw 15vh; }
+}
+
+@keyframes wordMove2 {
+    from { translate: 0 0; }
+    to   { translate: -25vw 20vh; }
+}
+
+@keyframes wordMove3 {
+    from { translate: 0 0; }
+    to   { translate: 20vw -25vh; }
+}
+
+@keyframes wordMove4 {
+    from { translate: 0 0; }
+    to   { translate: -15vw -20vh; }
+}
+
+@keyframes wordMove5 {
+    from { translate: 0 0; }
+    to   { translate: 35vw -10vh; }
+}
+
+@keyframes wordMove6 {
+    from { translate: 0 0; }
+    to   { translate: -30vw 10vh; }
+}
+
+@keyframes wordMove7 {
+    from { translate: 0 0; }
+    to   { translate: 15vw 30vh; }
+}
+
+@keyframes wordMove8 {
+    from { translate: 0 0; }
+    to   { translate: -20vw -15vh; }
+}
+
+@keyframes wordMove9 {
+    from { translate: 0 0; }
+    to   { translate: 25vw 25vh; }
+}
+
+@keyframes wordMove10 {
+    from { translate: 0 0; }
+    to   { translate: -35vw 20vh; }
+}
