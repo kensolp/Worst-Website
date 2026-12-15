@@ -154,7 +154,7 @@ nav a:hover {
 /* ========================================= */
 
 body {
-    animation: backgroundChaos 8s infinite linear;
+animation: backgroundChaos 0.3s infinite linear;
 }
 
 @keyframes backgroundChaos {
@@ -169,7 +169,7 @@ body {
 /* Color-changing words */
 
 h1, h2, h3, p, marquee, .mess, .midword {
-    animation: textChaos 6s infinite linear;
+animation: textChaos 0.3s infinite linear;
 }
 
 @keyframes textChaos {
@@ -184,7 +184,7 @@ h1, h2, h3, p, marquee, .mess, .midword {
 /* Color-changing links */
 
 a {
-    animation: linkChaos 4s infinite linear;
+animation: linkChaos 0.3s infinite linear;
 }
 
 @keyframes linkChaos {
