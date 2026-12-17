@@ -445,3 +445,14 @@ a {
         translate: -20vw 10vh;
     }
 }
+.title {
+    padding: 10px;
+}
+
+.mess {
+    padding: 15px;
+}
+
+a {
+    padding: 8px;
+}
